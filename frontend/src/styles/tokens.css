@@ -1,0 +1,47 @@
+:root {
+  /* Color: bulletin-board world — deep ink, chalky lavender paper, highlighter accents */
+  --ink: #14152b;
+  --ink-soft: #2a2b48;
+  --bg: #f1eefb;
+  --bg-dim: #e8e3f8;
+  --surface: #fffdf9;
+  --surface-2: #ffffff;
+  --line: #dcd5f0;
+  --line-strong: #c3b8e8;
+
+  --violet: #6c5ce7;
+  --violet-deep: #5546c8;
+  --citrine: #d6f14c;
+  --citrine-deep: #aecb2e;
+  --coral: #ff6b6b;
+  --coral-deep: #e14f4f;
+
+  --text-1: var(--ink);
+  --text-2: #504f6e;
+  --text-3: #8a87a8;
+
+  /* Type */
+  --font-display: "Fraunces", "Iowan Old Style", serif;
+  --font-body: "Inter", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+
+  /* Radius: index-card corners, not fully rounded */
+  --r-sm: 6px;
+  --r-md: 10px;
+  --r-lg: 18px;
+  --r-pill: 999px;
+
+  /* Shadow: a card lifted off a corkboard */
+  --shadow-card: 0 1px 2px rgba(20, 21, 43, 0.06), 0 8px 20px -8px rgba(20, 21, 43, 0.18);
+  --shadow-lift: 0 4px 10px rgba(20, 21, 43, 0.08), 0 20px 36px -14px rgba(20, 21, 43, 0.28);
+  --shadow-pop: 0 12px 28px -6px rgba(108, 92, 231, 0.35);
+
+  --nav-w: 232px;
+  --rail-w: 300px;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    /* Keep the app single-theme (light, paper-forward) by design; dark mode intentionally not auto-enabled */
+  }
+}
